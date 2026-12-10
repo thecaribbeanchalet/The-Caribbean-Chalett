@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /The-Caribbean-Chalett/admin.html
+Disallow: /admin.html
