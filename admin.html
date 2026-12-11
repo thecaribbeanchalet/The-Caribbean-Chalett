@@ -186,6 +186,22 @@ form.bf textarea{min-height:64px;resize:vertical}
 .day.hday{min-height:84px}
 .day.hday:not([class*="st-"]){background:#fff3d6}
 @media(max-width:560px){.day .hname span{font-size:.5rem;padding:0 2px}}
+
+.calwrap{margin-bottom:20px}
+.calwrap .card{padding:24px 26px}
+.gridb{display:grid;grid-template-columns:1.7fr 1fr;gap:18px;margin-bottom:22px;align-items:start}
+@media(max-width:900px){.gridb{grid-template-columns:1fr}}
+@media(min-width:900px){
+ .cal{gap:8px}
+ .day{min-height:112px;padding:8px 10px;border-radius:16px}
+ .day.hday{min-height:112px}
+ .day .d{font-size:.95rem}
+ .day .who{font-size:.85rem;margin-top:5px}
+ .day .hname span{font-size:.72rem;padding:2px 6px}
+ .day .pt{font-size:.68rem}
+ .dow{font-size:.85rem;padding:6px 0}
+ .cal-head h2{font-size:1.6rem}
+}
 </style>
 </head>
 <body>
@@ -238,7 +254,7 @@ form.bf textarea{min-height:64px;resize:vertical}
 
   <section class="kpis" id="kpis"></section>
 
-  <div class="grid2">
+  <div class="calwrap">
     <section class="card">
       <div class="cal-head">
         <button class="iconbtn" id="prevM" type="button" aria-label="الشهر السابق">›</button>
@@ -255,7 +271,8 @@ form.bf textarea{min-height:64px;resize:vertical}
       </div>
       <p class="cap" style="margin:10px 0 0">اضغطي على أي يوم لتشوفي تفاصيله أو تضيفي حجز.</p>
     </section>
-    <div style="display:grid;gap:16px;align-content:start">
+  </div>
+  <div class="gridb">
       <section class="card">
         <h2>إيرادات الحجوزات حسب الشهر (شيكل)</h2>
         <p class="cap" id="chartCap">مجموع مبالغ التأجير للحجوزات المدفوعة حسب شهر الاستلام. الحجوزات الملغاة غير محسوبة.</p>
@@ -266,7 +283,6 @@ form.bf textarea{min-height:64px;resize:vertical}
         <p class="cap">عدد الحجوزات المدفوعة حسب مثبّت الحجز في الفترة المختارة.</p>
         <table class="mini" id="staff"></table>
       </section>
-    </div>
   </div>
 
   <section>
