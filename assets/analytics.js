@@ -1,7 +1,7 @@
 /* Visitor statistics for the chalet site: Google Analytics 4 + Meta Pixel.
    Fill in the two IDs below. Leave one empty to turn that tool off. */
 (function () {
-  var GA_ID = '';      // Google Analytics 4 measurement ID, e.g. 'G-ABC123XYZ'
+  var GA_ID = 'G-HHD1Y29SZE';  // Google Analytics 4 measurement ID
   var PIXEL_ID = '';   // Meta Pixel / dataset ID, digits only, e.g. '1234567890123456'
 
   if (GA_ID) {
